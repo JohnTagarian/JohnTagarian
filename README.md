@@ -5,14 +5,11 @@ Computer Engineering student building reliable AI systems, graph-based retrieval
 I enjoy turning algorithms—from knowledge-graph retrieval to robot motion planning—into practical software with measurable results.
 ## Focus Areas
 
-- AI Systems: Agentic RAG, GraphRAG, LLM applications, knowledge graphs
-- Algorithms: graph retrieval, path planning, optimization, data structures
+- AI Systems: Agentic RAG, GraphRAG, LLM applications, OCR , Decision Model , Inference Engine
 - Robotics Software: perception pipelines, point-cloud processing, motion planning
-- Backend & Data: PostgreSQL, Neo4j, RESTful APIs
 
 
-
-**Tech:** Python, C/C++, ROS ,LangGraph ,RAG ,Graph Database (Neo4J) , Relational Database , Open3D ,pcl
+**Tech:** Python, C/C++, ROS ,LangGraph ,RAG ,Graph Database (Neo4J) , Relational Database(PostgreSQL) , Open3D ,pcl
 
 - Email: pondkitnag@gmail.com
 - LinkedIn: [linkedin.com/in/kantinan-khongnuam-6b3a542ba](https://www.linkedin.com/in/kantinan-khongnuam-6b3a542ba/)
